@@ -1,0 +1,6 @@
+{
+  "name": "4uKey Guide",
+  "description": "A professional landing page and feature guide for Tenorshare 4uKey, demonstrating key device recovery and bypass capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
